@@ -38,9 +38,11 @@ Aplicación didáctica de **pedidos de hamburguesas** en PHP puro, MySQL y MVC. 
 - `assets/`: CSS y JavaScript.
 
 ## Recursos de documentación
-- README
-- CHANGELOG
-- Guías técnica y de usuario: las elaborará el alumnado para el Evaluable 3.
+- README (este archivo) y CHANGELOG.
+- [Guía técnica](documentos/02_GUIA_TECNICA_Rios.pdf): requisitos, arquitectura MVC, instalación, configuración de la BD, verificación e incidencias.
+- [Guía de usuario](documentos/03_GUIA_USUARIO_Rios.pdf): tutoriales para clientes y administradores.
+- [Dosier de evidencias Git](documentos/01_EVIDENCIAS_GIT_Rios.pdf): historial, ramas, fusión y etiqueta `e3-v1.0.0`.
+- Versión documental: etiqueta `e3-v1.0.0` · Autor: Jesús Nahuel Ríos.
 
 ## Seguridad y alcance
 - Sesiones, hash de contraseñas, consultas preparadas, validación básica, control de roles y token CSRF.
