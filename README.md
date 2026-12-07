@@ -42,7 +42,8 @@ Aplicación didáctica de **pedidos de hamburguesas** en PHP puro, MySQL y MVC. 
 - [Guía técnica](documentos/02_GUIA_TECNICA_Rios.pdf): requisitos, arquitectura MVC, instalación, configuración de la BD, verificación e incidencias.
 - [Guía de usuario](documentos/03_GUIA_USUARIO_Rios.pdf): tutoriales para clientes y administradores.
 - [Dosier de evidencias Git](documentos/01_EVIDENCIAS_GIT_Rios.pdf): historial, ramas, fusión y etiqueta `e3-v1.0.0`.
-- Versión documental: etiqueta `e3-v1.0.0` · Autor: Jesús Nahuel Ríos.
+- Versión documental vigente: etiqueta `e3-v1.1.0` (guías con capturas de la instalación en XAMPP). Primera versión: `e3-v1.0.0`.
+- Autor: Jesús Nahuel Ríos.
 
 ## Seguridad y alcance
 - Sesiones, hash de contraseñas, consultas preparadas, validación básica, control de roles y token CSRF.
