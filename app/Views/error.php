@@ -1,0 +1,1 @@
+<section class="container error-page"><span>⚠️</span><p class="kicker">BURGERZONE</p><h1><?=h($pageTitle??'Error')?></h1><p><?=h($errorMessage??'Inténtalo de nuevo más tarde.')?></p><a class="btn primary" href="<?=h(link_to('home'))?>">Volver al inicio</a></section>

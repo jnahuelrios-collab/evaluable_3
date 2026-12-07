@@ -1,0 +1,14 @@
+# Entorno local y secretos (no versionar)
+/config/database.local.php
+.env
+.env.*
+!/config/database.example.php
+# Archivos temporales
+/logs/
+/cache/
+/tmp/
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

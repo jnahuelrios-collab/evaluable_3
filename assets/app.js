@@ -1,0 +1,2 @@
+document.querySelector('.mobile-toggle')?.addEventListener('click',function(){const nav=document.querySelector('.nav');const open=nav.classList.toggle('open');this.setAttribute('aria-expanded',String(open));});
+const filters=[...document.querySelectorAll('.filter')];filters.forEach(b=>b.addEventListener('click',()=>{filters.forEach(x=>x.classList.remove('active'));b.classList.add('active');document.querySelectorAll('[data-category]').forEach(card=>{card.hidden=b.dataset.filter!=='Todos'&&card.dataset.category!==b.dataset.filter;});}));
